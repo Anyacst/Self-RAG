@@ -29,4 +29,3 @@ This project implements the Self-RAG idea with prompts and a graph. It does not 
 
 - [CampusX](https://www.youtube.com/@campusx-official) YouTube channel, for the teaching this project is based on.
 - [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](https://arxiv.org/abs/2310.11511), the paper behind the main approach.
-- [Corrective Retrieval Augmented Generation](https://arxiv.org/abs/2401.15884), a related paper on checking retrieved documents and correcting poor retrieval.
